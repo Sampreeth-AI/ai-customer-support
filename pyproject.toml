@@ -9,7 +9,7 @@ dependencies = [
     "google-api-python-client>=2.204.1",
     "google-auth>=2.63.7",
     "psycopg[binary]>=3.3.11",
-    "pydantic-ai-slim[anthropic]>=2.84.0",
+    "pydantic-ai-slim[anthropic,google]>=2.84.0",
     "pydantic-settings>=2.16.4",
     "python-dotenv>=1.2.4",
 ]
@@ -17,7 +17,9 @@ dependencies = [
 [dependency-groups]
 dev = [
     "google-auth-oauthlib>=1.6.0",
+    "ipy>=1.2",
     "ipykernel>=7.4.0",
+    "kernel>=0.167.0",
     "nest-asyncio>=1.6.0",
     "pydantic-evals>=2.84.0",
 ]
